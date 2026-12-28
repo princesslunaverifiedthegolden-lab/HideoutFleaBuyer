@@ -20,7 +20,7 @@ using UnityEngine.Events;
 
 namespace HideoutFleaBuyer.Client
 {
-    [BepInPlugin("com.hideoutfleabuyer.client", "Hideout Flea Buyer", "1.1.0")]
+    [BepInPlugin("com.hideoutfleabuyer", "Hideout Flea Buyer", "1.1.0")]
     [BepInDependency("com.sptushonka.core")]
     public sealed class Plugin : BasePlugin
     {
