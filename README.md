@@ -24,5 +24,8 @@ These projects were used as references for how SPT mods work:
 [UltimateFlea](https://github.com/SVAR316/UltimateFlea),
 [QuickSell 5.0 port](https://github.com/Crystalpiny/QuickSell-SPT-5.0BE).
 
+## Disclaimer
+THIS IS A MOD FOR SPT AND HAS ZERO CONNECTION TO THE EFT LIVE BUILD OR BSG THEMSELVES. DO NOT TRY AND USE THIS ON LIVE BUILDS IT WILL NOT WORK.
+
 ## License
 MIT, see [LICENSE](LICENSE).
