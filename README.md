@@ -1,11 +1,16 @@
 # Hideout Flea Buyer 1.1.0 (SPT 5.0.1)
 
 Adds a **BUY FROM FLEA** button to the hideout upgrade menu. It buys the items you still need at the lowest
-flea market prices. Items that must be found in raid are never bought. **Not yet tested in game.**
+flea market prices. Items that must be found in raid are never bought. This has been tested in-game and appears to have no issues.
 
-## Build and install
+## Build From Source
 1. Needs the .NET 10 SDK. Double-click `build.bat`. It creates `HideoutFleaBuyer-1.1.0_SPT5.zip`.
 2. Close the game and server, then extract that zip into your SPT folder. Both DLLs are needed.
+
+## Installing
+1. Extract `HideoutFleaBuyer-1.1.0_SPT5.zip`
+2. Drag folder contents into your SPT directory.
+3. Done
 
 ## How it buys
 - Only what you lack, cheapest offers first, split over several offers if needed. Trader offers on the flea count too.
