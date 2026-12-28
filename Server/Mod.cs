@@ -34,7 +34,7 @@ namespace HideoutFleaBuyer.Server
 {
     public record ModMetadata : IModMetadata
     {
-        public string ModGuid { get; init; } = "com.hideoutfleabuyer.server";
+        public string ModGuid { get; init; } = "com.hideoutfleabuyer";
         public string Name { get; init; } = "HideoutFleaBuyer";
         public string Author { get; init; } = "you";
         public List<string>? Contributors { get; init; }
@@ -335,7 +335,7 @@ namespace HideoutFleaBuyer.Server
         public Task OnLoadAsync(CancellationToken cancellationToken)
         {
             FleaPurchasePatch.Service = service;
-            new Harmony("com.hideoutfleabuyer.server").Patch(
+            new Harmony("com.hideoutfleabuyer").Patch(
                 AccessTools.Method(typeof(TradeController), nameof(TradeController.ConfirmRagfairTrading)),
                 prefix: new HarmonyMethod(typeof(FleaPurchasePatch), nameof(FleaPurchasePatch.Prefix)));
             return Task.CompletedTask;
